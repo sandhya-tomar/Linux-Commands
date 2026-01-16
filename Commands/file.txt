@@ -1,0 +1,12 @@
+pwd            # Show current directory
+ls             # List files
+ls -a          # List including hidden files
+ls -li         # List with inode numbers and permissions
+mkdir name     # Create directory
+cd name        # Change directory
+touch file     # Create empty file
+rm file        # Delete file
+echo "text" > file   # Write to file
+cat file       # Read file
+ln file link   # Create hard link
+ln -s target link   # Create symbolic link

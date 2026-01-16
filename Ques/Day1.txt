@@ -1,0 +1,40 @@
+1. Create Directory Structure
+Using one command, create the following directory structure:
+practice/2026/january/week1
+
+>  mkdir -p practice/2026/January/week1
+
+
+2. Create Files
+Move into the week1 directory and create these files:
+file1.txt
+file2.txt
+
+> cd practice/2026/January/week1
+> touch file1.txt file2.txt
+
+
+3. List Files with Inode Numbers
+List all files in the week1 directory such that:
+Inode numbers are visible
+File permissions are shown
+
+> ls -li
+
+
+4. Create a Hard Link
+Create a hard link named file1_link.txt for the file file1.txt.
+
+> ln file1.txt file1_link.txt
+
+
+5. Verify Hard Link Behavior
+Delete file1.txt and then:
+Check whether file1_link.txt still exists
+Display the contents of file1_link.txt
+List inode numbers again and observe the result.
+
+> rm file1.txt
+> ls
+> cat file1_link.txt
+> ls -li
